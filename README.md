@@ -17,9 +17,9 @@ The data are computed during the build from the GitHub API and published only as
 
 The build reads many repositories, so the default `GITHUB_TOKEN` of the workflow can reach the rate limit of the API. When the secret `WRAPPED_TOKEN` exists (a fine-grained token with read-only access to public repositories), the workflow uses it instead.
 
-## People who are not listed
+## Excluded accounts
 
-Accounts of bots and applications are excluded in `config/wrapped.yml` with the `exclude` key. To remove any other account, add its login to that list and publish the change.
+Accounts that do not belong to a person are excluded in `config/wrapped.yml` with the `exclude` key (currently `claude`, an AI assistant). To remove any other account, add its login to that list and publish the change.
 
 ## Use it for another organization
 
@@ -39,7 +39,3 @@ Este repositorio es la instancia de Didactika de [git-wrapped](https://github.co
 - Incluye una persona ficticia, el usuario de demostración, que se abre en `#/me/demo`.
 - El sitio se genera cada lunes a las 05:00 UTC mediante GitHub Actions y se publica en GitHub Pages. Los datos se calculan durante la generación y no se almacenan en git.
 - Para usarlo con otra organización, copie `config/wrapped.yml` y `.github/workflows/wrapped.yml`, cambie la organización en la configuración, guarde un token de solo lectura como secreto `WRAPPED_TOKEN` y active GitHub Pages con la fuente "GitHub Actions".
-
-## Licence
-
-The configuration of this repository is published under the Apache License 2.0, as git-wrapped.
