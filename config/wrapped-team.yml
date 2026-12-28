@@ -1,8 +1,8 @@
-# Vista previa de la edición Team con una organización ficticia y datos sintéticos.
+# Vista previa de la edición Team: la persona de demostración con datos sintéticos de impacto.
 title: Didactika Wrapped Team
 edition: team
 languages: [es, en]
 timezone: Europe/Madrid
 period: { mode: calendar-year }
 publish_on: "12-01"
-demo: true
+demo_user: true
