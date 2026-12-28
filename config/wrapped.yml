@@ -1,0 +1,15 @@
+title: Didactika Wrapped
+edition: community
+languages: [es, en]
+timezone: Europe/Madrid
+period: { mode: calendar-year }
+publish_on: "12-01"
+visibility: public
+people_mode: all-contributors
+history: all
+demo_user: true
+exclude: []
+sources:
+  - type: github
+    org: didactika
+    token_env: GITHUB_TOKEN
