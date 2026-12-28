@@ -8,7 +8,7 @@ visibility: public
 people_mode: all-contributors
 history: all
 demo_user: true
-exclude: []
+exclude: [claude]
 sources:
   - type: github
     org: didactika
