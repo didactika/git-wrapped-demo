@@ -9,6 +9,12 @@ people_mode: all-contributors
 history: all
 demo_user: true
 exclude: [claude]
+people:
+  - id: eduardo-cubias
+    name: Eduardo Cubias
+    accounts:
+      - { platform: github, login: Eduardo-Cubiasss }
+      - { platform: github, login: Cubiasss-Eduardo }
 sources:
   - type: github
     org: didactika
