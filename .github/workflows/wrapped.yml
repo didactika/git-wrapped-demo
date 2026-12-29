@@ -24,12 +24,6 @@ jobs:
       - uses: didactika/git-wrapped@main
         env:
           GITHUB_TOKEN: ${{ secrets.WRAPPED_TOKEN || secrets.GITHUB_TOKEN }}
-      - uses: didactika/git-wrapped@main
-        with:
-          config: config/wrapped-team.yml
-          out: dist-team
-      - name: Publish the Team preview under /team
-        run: mv dist-team dist/team
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
