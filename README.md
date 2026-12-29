@@ -30,12 +30,3 @@ Accounts that do not belong to a person are excluded in `config/wrapped.yml` wit
 5. To use a custom domain, set `domain` in the configuration and the same name in Settings, Pages.
 
 The complete list of options is in the [configuration guide](https://github.com/didactika/git-wrapped/blob/main/docs/en/configuration.md).
-
-## Español
-
-Este repositorio es la instancia de Didactika de [git-wrapped](https://github.com/didactika/git-wrapped), un resumen anual al estilo "Wrapped" para equipos que usan git. El sitio publicado está disponible en <https://didactika.github.io/git-wrapped-demo/>.
-
-- Muestra únicamente las contribuciones públicas de la organización [didactika](https://github.com/didactika). Los repositorios privados no se leen.
-- Incluye una persona ficticia, el usuario de demostración, que se abre en `#/me/demo`.
-- El sitio se genera cada lunes a las 05:00 UTC mediante GitHub Actions y se publica en GitHub Pages. Los datos se calculan durante la generación y no se almacenan en git.
-- Para usarlo con otra organización, copie `config/wrapped.yml` y `.github/workflows/wrapped.yml`, cambie la organización en la configuración, guarde un token de solo lectura como secreto `WRAPPED_TOKEN` y active GitHub Pages con la fuente "GitHub Actions".
