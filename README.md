@@ -16,7 +16,7 @@ Everything is invented: the people, the repositories and the activity. The accou
 
 ## Documentation
 
-The documentation of the product is published at <https://docs.didactika.org/>, and its source is in the [`docs` folder](https://github.com/didactika/git-wrapped/tree/main/docs) of the engine.
+The documentation of the product is published at <https://docs.didactika.org/en/services/git-wrapped/> (also [in Spanish](https://docs.didactika.org/es/services/git-wrapped/)), and its source is in the [`docs` folder](https://github.com/didactika/git-wrapped/tree/main/docs) of the engine.
 
 ## How it is built
 
