@@ -1,32 +1,29 @@
-# Didactika Wrapped
+# git-wrapped demo
 
-This repository is the Didactika instance of [git-wrapped](https://github.com/didactika/git-wrapped), a "Wrapped" style year in review for teams that use git. The published site is available at <https://didactika.github.io/git-wrapped-demo/>.
+The public demonstration of [git-wrapped](https://github.com/didactika/git-wrapped), a "Wrapped" style year in review for teams that use git.
+
+**Open it: <https://didactika.github.io/git-wrapped-demo/>**
+
+No account is needed. Choose **Explore as a person** to open the Wrapped, the home and the journey of an example person, or **Explore as admin** to walk through the administration.
 
 ## What it shows
 
-- A Wrapped for every person who contributed to the public repositories of the [didactika](https://github.com/didactika) organization: commits, rhythm, languages, collaboration, archetype and badges.
-- Public contributions only. Private repositories are never read and their activity never appears.
-- A fictional person, the demo user, so that anyone can see a complete story without using real data. It opens at `#/me/demo`.
-- Spanish and English, selected from the language of the browser.
+- An example person with five years of activity, 2022 to 2026. Each year has its own look and its own story: archetype, badges and rhythm.
+- A small team for the administration and the comparisons.
+- English and Spanish, light and dark, installable as an app.
+
+Everything is invented: the people, the repositories and the activity. The accounts point to `git.example.com`, a reserved name. What you change in the administration stays in your browser and is never sent to any service.
+
+## Documentation
+
+The documentation of the product is published at <https://docs.didactika.org/>, and its source is in the [`docs` folder](https://github.com/didactika/git-wrapped/tree/main/docs) of the engine.
 
 ## How it is built
 
-The workflow `.github/workflows/wrapped.yml` runs every Monday at 05:00 UTC, on demand and on every push to `main`. It calls the action `didactika/git-wrapped@main` with `config/wrapped.yml`, uploads the generated static site as a GitHub Pages artifact and deploys it.
+The workflow `.github/workflows/wrapped.yml` runs every Monday at 05:00 UTC, on demand and on every push to `main`. It calls the action `didactika/git-wrapped@main` with `config/wrapped.yml` and publishes the result with GitHub Pages. It reads no repository and needs no token or secret.
 
-The data are computed during the build from the GitHub API and published only as part of the Pages artifact. No data is stored in git: this repository contains the configuration and the workflow, nothing else.
+`config/wrapped.yml` sets `demo: true` and declares no `sources`, so the engine creates the fictional data during the build. Activity dated after the moment of the build is left out, so the current year grows with each run.
 
-The build reads many repositories, so the default `GITHUB_TOKEN` of the workflow can reach the rate limit of the API. When the secret `WRAPPED_TOKEN` exists (a fine-grained token with read-only access to public repositories), the workflow uses it instead.
+## Use git-wrapped with your own team
 
-## Excluded accounts
-
-Accounts that do not belong to a person are excluded in `config/wrapped.yml` with the `exclude` key (currently `claude`, an AI assistant). To remove any other account, add its login to that list and publish the change.
-
-## Use it for another organization
-
-1. Fork this repository, or create a new one and copy `config/wrapped.yml` and `.github/workflows/wrapped.yml`.
-2. In `config/wrapped.yml`, change `title`, `timezone`, `languages` and the `org` of the source. Set `demo_user: false` if the fictional person is not wanted.
-3. Create a read-only token and store it as the repository secret `WRAPPED_TOKEN`.
-4. In Settings, Pages, choose "GitHub Actions" as the source, and run the workflow.
-5. To use a custom domain, set `domain` in the configuration and the same name in Settings, Pages.
-
-The complete list of options is in the [configuration guide](https://github.com/didactika/git-wrapped/blob/main/docs/en/configuration.md).
+Start from the [quick start](https://github.com/didactika/git-wrapped#readme). The options are listed in the [configuration reference](https://github.com/didactika/git-wrapped/blob/main/docs/en/reference/configuration.md).
