@@ -1,20 +1,15 @@
-title: Didactika Wrapped
-languages: [es, en]
+# The public demonstration of git-wrapped. Everything in it is invented: there are no sources, so the engine builds a
+# fictional team and an example person with a different kind of year since 2022.
+title: git-wrapped demo
+demo: true
+# Public address of the site: a shared link takes its title, description and preview image from it.
+url: https://didactika.github.io/git-wrapped-demo/
+# The first language is the one of a visitor whose browser asks for neither.
+languages: [en, es]
 timezone: Europe/Madrid
 period: { mode: calendar-year }
 publish_on: "12-01"
-visibility: public
-people_mode: all-contributors
-history: all
-demo_user: true
-exclude: [claude]
-people:
-  - id: eduardo-cubias
-    name: Eduardo Cubias
-    accounts:
-      - { platform: github, login: Eduardo-Cubiasss }
-      - { platform: github, login: Cubiasss-Eduardo }
-sources:
-  - type: github
-    org: didactika
-    token_env: GITHUB_TOKEN
+# The years so far are published and the following ones open on their generation day; a visitor can try other choices.
+years:
+  open: [2022, 2023, 2024, 2025, 2026]
+  automatic_from: 2027
